@@ -19,3 +19,9 @@ Automated tests for the ParaBank demo banking website.
 ## How to Run
 1. Import the project into Eclipse as a Maven project.
 2. Right-click `testng.xml` and choose Run As > TestNG Suite.
+
+## Test Results
+![Test results](images/results.png)
+
+## Cucumber Report
+![Cucumber report](images/report.png)
